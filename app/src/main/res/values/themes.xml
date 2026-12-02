@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.HiddenCameraDetector" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#1E3A5F</item>
+        <item name="colorPrimaryVariant">#13263F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E0533D</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+    </style>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hidden Camera Detector</string>
+    <string name="disclaimer">This app is a privacy sweep assistant, NOT a guaranteed detector. Every tool here gives clues, not proof. Always combine it with a physical inspection.</string>
+</resources>
